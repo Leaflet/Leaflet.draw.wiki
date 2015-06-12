@@ -10,7 +10,7 @@ var drawControl = new L.Control.Draw({
 map.addControl(drawControl);
 ````
 
-### Options
+#### Options
 
 These options make up the root object that is used when initialising the Leaflet.draw control. E.g.
 
