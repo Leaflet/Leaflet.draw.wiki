@@ -1,3 +1,9 @@
+## Table of Contents
+[L.Control.Draw](#lcontroldraw)  
+[L.Draw Handlers](#ldrawhandlers)  
+[L.Edit Handlers](#ledithandlers)
+
+<a name="lcontroldraw" />
 ## L.Control.Draw
 
 ````js
@@ -83,6 +89,7 @@ These options will allow you to configure the draw toolbar and its handlers.
 | `remove` | - | Removes all draw and edit toolbars from the map.
 | `setDrawingOptions(<DrawOptions> options)` | - | Sets the options of the draw control.
 
+<a name="ldrawhandlers" />
 ## L.Draw Handlers
 
 The following options will allow you to configure the individual draw handlers. 
@@ -136,3 +143,27 @@ Polygon options include all of the Polyline options plus the option to show the 
 | zIndexOffset | Number | `2000` | This should be a high number to ensure that you can draw over all other layers on the map.
 | repeatMode | Bool | `false` | Determines if the draw tool remains enabled after drawing a shape.
 
+<a name="ledithandlers" />
+## L.Edit Handlers
+
+These options will allow you to configure the edit toolbar and its handlers.
+
+<a name="edithandleroptions" />
+#### EditHandlerOptions
+
+| Option | Type | Default | Description
+| --- | --- | --- | ---
+| selectedPathOptions | [Leaflet Path options](http://leafletjs.com/reference.html#path-options) | [See code](https://github.com/Leaflet/Leaflet.draw/blob/master/src/edit/handler/EditToolbar.Edit.js#L9) | The path options for how the layers will look while in edit mode. If this is set to null the editable path options will not be set.
+
+**Note:** To maintain the original layer color of the layer use `maintainColor: true` within `selectedPathOptions`.
+
+E.g. The edit options below will maintain the layer color and set the edit opacity to 0.3.
+
+````js
+{
+	selectedPathOptions: {
+		maintainColor: true,
+		opacity: 0.3
+	}
+}
+````
