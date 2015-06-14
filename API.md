@@ -82,3 +82,57 @@ These options will allow you to configure the draw toolbar and its handlers.
 | --- | --- | ---
 | `remove` | - | Removes all draw and edit toolbars from the map.
 | `setDrawingOptions(<DrawOptions> options)` | - | Sets the options of the draw control.
+
+## L.Draw Handlers
+
+The following options will allow you to configure the individual draw handlers. 
+
+<a name="polylineoptions" />
+#### PolylineOptions
+
+Polyline and Polygon drawing handlers take the same options.
+
+| Option | Type | Default | Description
+| --- | --- | --- | ---
+| allowIntersection | Bool | `true` | Determines if line segments can cross.
+| drawError | Object | [See code](https://github.com/Leaflet/Leaflet.draw/blob/master/src/draw/handler/Draw.Polyline.js#L10) | Configuration options for the error that displays if an intersection is detected.
+| guidelineDistance | Number | `20` | Distance in pixels between each guide dash.
+| shapeOptions | [Leaflet Polyline options](http://leafletjs.com/reference.html#polyline-options) | [See code](https://github.com/Leaflet/Leaflet.draw/blob/master/src/draw/handler/Draw.Polyline.js#L20) | The options used when drawing the polyline/polygon on the map.
+| metric | Bool | `true` | Determines which measurement system (metric or imperial) is used.
+| zIndexOffset | Number | `2000` | This should be a high number to ensure that you can draw over all other layers on the map.
+| repeatMode | Bool | `false` | Determines if the draw tool remains enabled after drawing a shape.
+
+<a name="polygonoptions" />
+#### PolygonOptions
+
+Polygon options include all of the Polyline options plus the option to show the approximate area.
+
+| Option | Type | Default | Description
+| --- | --- | --- | ---
+| showArea | Bool | `false` | Show the area of the drawn polygon in m², ha or km². **The area is only approximate and become less accurate the larger the polygon is.**
+
+<a name="rectangleoptions" />
+#### RectangleOptions
+
+| Option | Type | Default | Description
+| --- | --- | --- | ---
+| shapeOptions | [Leaflet Path options](http://leafletjs.com/reference.html#path-options) | [See code](https://github.com/Leaflet/Leaflet.draw/blob/master/src/draw/handler/Draw.Rectangle.js#L7) | The options used when drawing the rectangle on the map.
+| repeatMode | Bool | `false` | Determines if the draw tool remains enabled after drawing a shape.
+
+<a name="circleoptions" />
+#### CircleOptions
+
+| Option | Type | Default | Description
+| --- | --- | --- | ---
+| shapeOptions | [Leaflet Path options](http://leafletjs.com/reference.html#path-options) | [See code](https://github.com/Leaflet/Leaflet.draw/blob/master/src/draw/handler/Draw.Circle.js#L7) | The options used when drawing the circle on the map. 
+| repeatMode | Bool | `false` | Determines if the draw tool remains enabled after drawing a shape.
+
+<a name="markeroptions" />
+#### MarkerOptions
+
+| Option | Type | Default | Description
+| --- | --- | --- | ---
+| icon | [Leaflet Icon](http://leafletjs.com/reference.html#icon) | `L.Icon.Default()` | The icon displayed when drawing a marker.
+| zIndexOffset | Number | `2000` | This should be a high number to ensure that you can draw over all other layers on the map.
+| repeatMode | Bool | `false` | Determines if the draw tool remains enabled after drawing a shape.
+
