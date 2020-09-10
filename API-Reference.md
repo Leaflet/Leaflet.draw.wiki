@@ -4,6 +4,7 @@
 [L.Edit Handlers](#ledithandlers)
 
 <a name="lcontroldraw" />
+
 ## L.Control.Draw
 
 ````js
@@ -59,6 +60,7 @@ var options = {
 | edit | [EditOptions](#editoptions) | `false` | The options used to configure the edit toolbar.
 
 <a name="drawoptions" />
+
 #### DrawOptions
 
 These options will allow you to configure the draw toolbar and its handlers.
@@ -72,6 +74,7 @@ These options will allow you to configure the draw toolbar and its handlers.
 | marker | [MarkerOptions](#markeroptions) | `{ }` | Marker draw handler options. Set to `false` to disable handler.
 
 <a name="editoptions" />
+
 #### EditOptions
 
 These options will allow you to configure the draw toolbar and its handlers.
@@ -90,11 +93,13 @@ These options will allow you to configure the draw toolbar and its handlers.
 | `setDrawingOptions(<DrawOptions> options)` | - | Sets the options of the draw control.
 
 <a name="ldrawhandlers" />
+
 ## L.Draw Handlers
 
 The following options will allow you to configure the individual draw handlers. 
 
 <a name="polylineoptions" />
+
 #### PolylineOptions
 
 Polyline and Polygon drawing handlers take the same options.
@@ -110,6 +115,7 @@ Polyline and Polygon drawing handlers take the same options.
 | repeatMode | Bool | `false` | Determines if the draw tool remains enabled after drawing a shape.
 
 <a name="polygonoptions" />
+
 #### PolygonOptions
 
 Polygon options include all of the Polyline options plus the option to show the approximate area.
@@ -119,6 +125,7 @@ Polygon options include all of the Polyline options plus the option to show the 
 | showArea | Bool | `false` | Show the area of the drawn polygon in m², ha or km². **The area is only approximate and become less accurate the larger the polygon is.**
 
 <a name="rectangleoptions" />
+
 #### RectangleOptions
 
 | Option | Type | Default | Description
@@ -127,6 +134,7 @@ Polygon options include all of the Polyline options plus the option to show the 
 | repeatMode | Bool | `false` | Determines if the draw tool remains enabled after drawing a shape.
 
 <a name="circleoptions" />
+
 #### CircleOptions
 
 | Option | Type | Default | Description
@@ -135,6 +143,7 @@ Polygon options include all of the Polyline options plus the option to show the 
 | repeatMode | Bool | `false` | Determines if the draw tool remains enabled after drawing a shape.
 
 <a name="markeroptions" />
+
 #### MarkerOptions
 
 | Option | Type | Default | Description
@@ -144,11 +153,13 @@ Polygon options include all of the Polyline options plus the option to show the 
 | repeatMode | Bool | `false` | Determines if the draw tool remains enabled after drawing a shape.
 
 <a name="ledithandlers" />
+
 ## L.Edit Handlers
 
 These options will allow you to configure the edit toolbar and its handlers.
 
 <a name="edithandleroptions" />
+
 #### EditHandlerOptions
 
 | Option | Type | Default | Description
