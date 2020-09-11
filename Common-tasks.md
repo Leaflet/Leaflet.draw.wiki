@@ -6,6 +6,7 @@
 [Creating a custom build](#custombuild)
 
 <a name="eg" />
+
 ## Example Leaflet.draw config
 
 The following example will show you how to:
@@ -84,6 +85,7 @@ map.on('draw:created', function (e) {
 ````
 
 <a name="disabletoolbar" />
+
 ## Disabling a toolbar
 
 If you do not want a particular toolbar in your app you can turn it off by setting the toolbar to false.
@@ -98,6 +100,7 @@ var drawControl = new L.Control.Draw({
 ````
 
 <a name="disabletoolbaritem" />
+
 ## Disabling a toolbar item
 
 If you want to turn off a particular toolbar item, set it to false. The following disables drawing polygons and markers. It also turns off the ability to edit layers.
@@ -116,6 +119,7 @@ var drawControl = new L.Control.Draw({
 ````
 
 <a name="changedrawoptions" />
+
 ## Changing a drawing handlers options
 
 You can change a draw handlers options after initialisation by using the `setDrawingOptions` method on the Leaflet.draw control.
@@ -133,6 +137,7 @@ drawControl.setDrawingOptions({
 ````
 
 <a name="custombuild" />
+
 ## Creating a custom build
 
 If you only require certain handlers (and not the UI), you may wish to create a custom build. You can generate the relevant jake command using the [build html file](https://github.com/Leaflet/Leaflet.draw/blob/master/build/build.html). 
